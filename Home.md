@@ -8,5 +8,18 @@ You are trapped inside a spaceship, no one answers and you hear noises coming fr
 Your objective is to escape using an emergency pod, but it won't be so easy... Open all the doors, investigate what happened to the spaceship and fight non-friendly guests.
 
 ## Map 🗺
+TBD
 
 ## Gameplay 🎮
+
+Here you have the supported commands:
+- `north|south|east|west`: Go to the room on that direction.
+- `pick|take object_name`: Pickup the specified object.
+- `drop object_name`: Leave the object on the floor.
+- `open object|door`: Try to open an object or a door.
+- `open object|door with object_name`: Try to open an object or a door with an item of your inventory.
+- `assign weapon_name`: Assign the specified weapon as default weapon.
+- `attack`: Attack to the first creature found.
+- `attack with weapon_name`: Attack to the first creature found with the specified object.
+- `attack creature_name`: Attack to the specified creature.
+- `attack creature_name` with weapon_name`: Attack to the specified creature with the specified object.
