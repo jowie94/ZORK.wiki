@@ -13,6 +13,7 @@ TBD
 ## Gameplay 🎮
 
 Here you have the supported commands:
+- `look`: Gives you information about the current room.
 - `north|south|east|west`: Go to the room on that direction.
 - `pick|take object_name`: Pick the specified object and save it into the inventory.
 - `drop object_name`: Leave the object on the floor.
