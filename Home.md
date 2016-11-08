@@ -14,7 +14,7 @@ TBD
 
 Here you have the supported commands:
 - `north|south|east|west`: Go to the room on that direction.
-- `pick|take object_name`: Pickup the specified object.
+- `pick|take object_name`: Pick the specified object and save it into the inventory.
 - `drop object_name`: Leave the object on the floor.
 - `open object|door`: Try to open an object or a door.
 - `open object|door with object_name`: Try to open an object or a door with an item of your inventory.
