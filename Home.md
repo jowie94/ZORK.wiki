@@ -16,6 +16,7 @@ Here you have the supported commands:
 - `look`: Gives you information about the current room.
 - `north|south|east|west`: Go to the room on that direction.
 - `pick|take object_name`: Pick the specified object and save it into the inventory.
+- `pick|take object_name from container_name`: Picks the specified object from the specified container and saves it into the inventory.
 - `drop object_name`: Leave the object on the floor.
 - `open object|door`: Try to open an object or a door.
 - `open object|door with object_name`: Try to open an object or a door with an item of your inventory.
