@@ -19,9 +19,11 @@ Here you have the supported commands:
 - `pick|take object_name from container_name`: Picks the specified object from the specified container and saves it into the inventory.
 - `drop object_name`: Leave the object on the floor.
 - `open north|south|east|west door`: Try to open a door.
+- `close north|south|east|west door`: Try to close a door.
 - `open object` Try to open an object.
-- `open north|south|east|west door with object_name`: Try to open a door with an item of your inventory.
-- `open object with object_name`: Try to open an object
+- `close object` Try to close an object.
+- `unlock north|south|east|west door with object_name`: Try to unlock a door with an item of your inventory.
+- `lock north|south|east|west door with object_name`: Try to lock a door with an item of your inventory.
 - `assign weapon_name`: Assign the specified weapon as default weapon.
 - `attack`: Attack to the first creature found.
 - `attack with weapon_name`: Attack to the first creature found with the specified object.
