@@ -25,7 +25,8 @@ Here you have the supported commands:
 - `close object` Try to close an object.
 - `unlock north|south|east|west door with object_name`: Try to unlock a door with an item of your inventory.
 - `lock north|south|east|west door with object_name`: Try to lock a door with an item of your inventory.
-- `assign weapon_name`: Assign the specified weapon as default weapon.
+- `equip weapon_name|armour_name`: Equip the specified weapon or armour.
+- `unequip weapon|armour|weapon_name|armour_name`: Unequip the specified weapon or armour.
 - `attack`: Attack to the first creature found.
 - `attack with weapon_name`: Attack to the first creature found with the specified object.
 - `attack creature_name`: Attack to the specified creature.
