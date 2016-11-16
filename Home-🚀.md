@@ -8,7 +8,8 @@ You are trapped inside a spaceship, no one answers and you hear noises coming fr
 Your objective is to escape using an emergency pod, but it won't be so easy... Open all the doors, investigate what happened to the spaceship and fight non-friendly guests.
 
 ## Map 🗺
-![ZORK Map](https://github.com/jowie94/ZORK/blob/master/doc/ZORKMap_hints.png)
+![ZORK Map](https://github.com/jowie94/ZORK/blob/master/doc/ZORKMap.png)
+You'll find the full in the Full map section of the wiki https://github.com/jowie94/ZORK/wiki/Full-Map-%F0%9F%97%BA
 
 ## Gameplay 🎮
 
