@@ -30,10 +30,8 @@ Here you have the supported commands:
 - `lock north|south|east|west door with object_name`: Try to lock a door with an item of your inventory.
 - `equip weapon_name|armour_name`: Equip the specified weapon or armour.
 - `unequip weapon|armour|weapon_name|armour_name`: Unequip the specified weapon or armour.
-- `attack`: Attack to the first creature found.
-- `attack with weapon_name`: Attack to the first creature found with the specified object.
 - `attack creature_name`: Attack to the specified creature.
-- `attack creature_name` with weapon_name`: Attack to the specified creature with the specified object.
+- `attack`: Attack to the last creature attacked.
 - `stats`: Gives your current stats.
 - `examine creature_name`: Gives information about a creature.
-- `loot creature_name`: Loots a creature if dead.
+- `loot creature_name`: Loots a creature and gets its objects if dead.
