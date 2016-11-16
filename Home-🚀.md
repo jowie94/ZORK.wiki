@@ -9,7 +9,7 @@ Your objective is to escape using an emergency pod, but it won't be so easy... O
 
 ## Map 🗺
 ![ZORK Map](https://github.com/jowie94/ZORK/blob/master/doc/ZORKMap.png)
-You'll find the full in the ![Full map 🗺](https://github.com/jowie94/ZORK/wiki/Full-Map-%F0%9F%97%BA) section of the wiki
+You'll find the full in the [Full map 🗺](https://github.com/jowie94/ZORK/wiki/Full-Map-%F0%9F%97%BA) section of the wiki
 
 ## Gameplay 🎮
 
