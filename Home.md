@@ -35,4 +35,4 @@ Here you have the supported commands:
 - `stats`: Gives your current stats.
 - `examine creature_name`: Gives information about a creature.
 - `loot creature_name`: Loots a creature and gets its objects if dead.
-- `help`: This help.
+- `help`: This help message.
