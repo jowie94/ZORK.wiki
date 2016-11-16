@@ -36,3 +36,4 @@ Here you have the supported commands:
 - `examine creature_name`: Gives information about a creature.
 - `loot creature_name`: Loots a creature and gets its objects if dead.
 - `help`: This help message.
+- `exit`: Exits the game.
