@@ -14,6 +14,8 @@ Your objective is to escape using an emergency pod, but it won't be so easy... O
 
 Here you have the supported commands:
 - `look`: Gives you information about the current room.
+- `look me`: Gives information about you.
+- `look object_name`: Gives information about an object.
 - `north|south|east|west`: Go to the room on that direction.
 - `pick|take object_name`: Pick the specified object and save it into the inventory.
 - `pick|take object_name from container_name`: Picks the specified object from the specified container and saves it into the inventory.
@@ -31,3 +33,6 @@ Here you have the supported commands:
 - `attack with weapon_name`: Attack to the first creature found with the specified object.
 - `attack creature_name`: Attack to the specified creature.
 - `attack creature_name` with weapon_name`: Attack to the specified creature with the specified object.
+- `stats`: Gives your current stats.
+- `examine creature_name`: Gives information about a creature.
+- `loot creature_name`: Loots a creature if dead.
